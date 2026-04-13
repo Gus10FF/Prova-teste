@@ -1,0 +1,68 @@
+<div class="container">
+  <div class="display-4 text-center">Cadastro de Times</div>
+
+  <form [formGroup]="formGroupTime">
+    <div class="mb-3">
+      <label for="inputName" class="form-label">Nome</label>
+      <input
+        formControlName="name"
+        type="text"
+        class="form-control"
+        id="inputName"
+      />
+    </div>
+
+    <div class="mb-3">
+      <label for="inputTrainer" class="form-label">Treinador</label>
+      <input
+        formControlName="trainer"
+        type="text"
+        class="form-control"
+        id="inputTrainer"
+      />
+    </div>
+
+    <div class="mb-3">
+      <label for="inputStadium" class="form-label">Stádio</label>
+      <input
+        formControlName="stadium"
+        type="text"
+        class="form-control"
+        id="inputStadium"
+      />
+    </div>
+
+    <button *ngIf="!isEditing"   type="submit" class="btn btn-primary" (click)="save()">Salvar</button>
+     <button *ngIf="isEditing"   type="submit" class="btn btn-primary"  (click)="update()">Atualizar</button>
+  </form>
+
+
+  Times Cadastrados: {{time().length}}
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Nome</th>
+      <th scope="col">Treinador</th>
+      <th scope="col">Stádio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of time()">
+       <th scope="row">{{p.id}}</th>
+      <td>{{p.name}}</td>
+      <td>{{p.trainer}}</td>
+      <td>{{p.stadium}}</td>
+      <td>
+          <button class="btn btn-danger" (click)="delete(p)">
+            Remover
+          </button>
+      </td>
+      <td>
+  <button class="btn btn-secondary" (click)="onClickUpdate(p)">Alterar</button>
+</td>
+    </tr>
+  </tbody>
+</table>
+</div>

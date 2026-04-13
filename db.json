@@ -1,0 +1,34 @@
+{
+  "times": [
+    {
+      "id": 1,
+      "name": "Time 1",
+      "trainer": "Treinador 1",
+      "stadium": "Estádio 1"
+    },
+    {
+      "id": 2,
+      "name": "Time 2",
+      "trainer": "Treinador 2",
+      "stadium": "Estádio 2"
+    },
+    {
+      "id": 3,
+      "name": "Time 3",
+      "trainer": "Treinador 3",
+      "stadium": "Estádio 3"
+    },
+    {
+      "id": 4,
+      "name": "Time 4",
+      "trainer": "Treinador 4",
+      "stadium": "Estádio 4"
+    },
+    {
+      "id": 5,
+      "name": "Time 5",
+      "trainer": "Treinador 5",
+      "stadium": "Estádio 5"
+    }
+  ]
+}
